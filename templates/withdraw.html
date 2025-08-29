@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Withdraw Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .withdraw-form {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            margin-left: 50%;
+            padding:3%;
+        }
+        .withdraw-form h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .withdraw-form input[type="number"] {
+            padding: 10px;
+            width: 100%;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        .withdraw-form input[type="submit"] {
+            background-color: #dc3545;
+            color: white;
+            padding: 10px;
+            width: 100%;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .withdraw-form input[type="submit"]:hover {
+            background-color: #c82333;
+        }
+    </style>
+</head>
+<body style="background-image: url(https://st5.depositphotos.com/65561012/62489/v/450/depositphotos_624892760-stock-illustration-bitcoin-atm-illustration-design-isometric.jpg); background-repeat: no-repeat; background-size: cover;">
+
+    <form class="withdraw-form" action="#" method="post">
+        <h2>Withdraw Amount</h2>
+        <input type="number" name="amount" placeholder="Enter amount to withdraw" required>
+        <input type="submit" value="Submit">
+    </form>
+
+</body>
+</html>

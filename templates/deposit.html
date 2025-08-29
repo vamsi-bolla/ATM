@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Deposit Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .deposit-form {
+            background-color: rgba(255, 255, 255, 0.19);
+            padding:60px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            margin-left:50%;
+        }
+        .deposit-form h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .deposit-form input[type="number"] {
+            padding: 10px;
+            width: 100%;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        .deposit-form input[type="submit"] {
+            background-color: #28a745;
+            color: white;
+            padding: 10px;
+            width: 100%;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .deposit-form input[type="submit"]:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body style="background-image: url(https://static.vecteezy.com/system/resources/previews/009/485/147/non_2x/atm-automated-on-orange-wall-background-teller-machine-24-hour-dollar-bills-pouring-and-gold-coins-fall-money-transfers-financial-transactions-template-for-advertisement-horizontal-long-vector.jpg); background-repeat: initial; background-size: cover;">
+
+    <form class="deposit-form" action="#" method="post">
+        <h2>Deposit Amount</h2>
+        <input type="number" name="amount" placeholder="Enter amount" required>
+        <input type="submit" value="Submit">
+    </form>
+
+</body>
+</html>

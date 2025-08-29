@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bank Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f8fa;
+      margin: 0;
+      padding: 0;
+    }
+
+    .dashboard {
+      max-width: 500px;
+      margin: 80px auto;
+      margin-right:50%;
+      margin-top:7%;
+      padding: 30px;
+      /* background: white; */
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    .btn {
+      display: block;
+      width: 80%;
+      margin: 10px auto;
+      padding: 12px;
+      font-size: 16px;
+      color: white;
+      background-color:rgb(113, 113, 225);
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #0056b3;
+    }
+
+    .btn.logout {
+      background-color: #28a745;
+    }
+
+    .btn.logout:hover {
+      background-color: #1e7e34;
+    }
+
+    .btn.delete {
+      background-color: #dc3545;
+    }
+
+    .btn.delete:hover {
+      background-color: #b02a37;
+    }
+  </style>
+</head>
+<body style="background-image: url(https://img.lovepik.com/bg/20240319/Blue-Wall-ATM-Machine-with-Copy-Space-3D-Illustration_4786207_wh1200.jpg); background-size: cover; background-repeat: no-repeat;">
+  <div class="dashboard">
+    <h2>Welcome to Your Dashboard</h2>
+    {{username}}
+    <a href="{{url_for('deposit',username=username)}}"><button class="btn">Deposit</button></a>
+    <a href="{{url_for('withdraw',username=username)}}"><button class="btn">Withdraw</button></a>
+    <a href="{{url_for('balance',username=username)}}"><button class="btn">Balance</button></a>
+    <a href="{{url_for('statementsdata',username=username)}}"><button class="btn">Statement</button></a>
+    <a href="{{url_for('logout',username=username)}}"><button class="btn logout">Logout</button></a>
+    <a href="{{url_for('accountdelete',username=username)}}"><button class="btn delete">Delete Account</button></a>
+  </div>
+</body>
+</html>
